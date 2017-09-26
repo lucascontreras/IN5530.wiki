@@ -3,4 +3,4 @@
 Esta documentación busca guiar a los estudiantes del curso a lo largo del mismo, enfocándose principalmente en las herramientas de D3 utilizadas.
 
 ## Recursos
-* [Qué es D3.js](Qué es D3.js)
+* [Qué es D3.js](Qué-es-D3.js)
