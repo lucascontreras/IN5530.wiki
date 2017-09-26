@@ -4,6 +4,3 @@ Esta documentación busca guiar a los estudiantes del curso a lo largo del mismo
 
 ## Recursos
 * [Qué descargar](Qué-descargar)
-
-`hola es esto`
-`código?`
