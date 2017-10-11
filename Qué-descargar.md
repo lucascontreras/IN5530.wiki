@@ -10,4 +10,4 @@
 
 * [Netbeans](http://www.oracle.com/technetwork/java/javase/downloads/jdk-netbeans-jsp-142931.html)
 
-* [D3.js](https://d3js.org/):librería de Javascript para crear visualizaciones accesibles a través de la web
+* [D3.js](https://d3js.org/): librería de Javascript para crear visualizaciones accesibles a través de la web.
