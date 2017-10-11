@@ -15,7 +15,7 @@ Representación de imágenes escalables,sujetas a interacción y animación.Se p
 ## Gráficos simples
 
 ### Histograma
-
+** explicar de a menos líneas de código?
 Finalmente,al incorporar todos estos elementos,se obtiene el resultado deseado :
 ```Javascript       	
     	svg = d3.select("svg")
