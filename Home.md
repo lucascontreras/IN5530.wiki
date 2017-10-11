@@ -32,3 +32,4 @@ Finalmente,al incorporar todos estos elementos,se obtiene el resultado deseado :
 				.attr("y", function(d) {return 600 - d.numero/2;})
 ```
 > Líneas de códigos después de append("rect") definen la altura de las barras, y la estética del gráfico.
+
