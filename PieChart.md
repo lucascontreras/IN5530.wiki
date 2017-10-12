@@ -34,16 +34,24 @@ function dataViz_piechart(data) {
 		frecuencias.push(element.frequency);
 	});
 ```
-
+Se guarda un [esquema de colores](https://github.com/d3/d3-scale/blob/master/README.md#category-scales) como una [escala ordinal](https://github.com/d3/d3-scale/blob/master/README.md#ordinal-scales) en la variable _colorScale_. Los _log_ en la consola ayudan a entender mejor esta definición:
 ```js
-	//escala con colores
-	//https://github.com/d3/d3-scale/blob/master/README.md#schemeCategory10
-	console.log("Colores");
-	var colorScale = d3.scaleOrdinal(d3.schemeCategory20c);
-	console.log(d3.schemeCategory20c);
-	      
-	//piechart
-	console.log("PieChart");
-	pieChart = d3.pie()(frecuencias);
-	console.log(pieChart);
+console.log("Colores");
+var colorScale = d3.scaleOrdinal(d3.schemeCategory20c);
+console.log(d3.schemeCategory20c);
+```
+De forma análoga, se guarda el PieChart con los datos de frecuencias para luego dibujarlo. D3 realiza la transformación correspondiente, asignando los ángulos para dibujar cada una de las partes del gráfico:
+```js
+console.log("PieChart");
+pieChart = d3.pie()(frecuencias);
+console.log(pieChart);
+```
+Los _log_ en la consola ayudan a entender mejor esta transformación. Se ejemplifica con el primer elemento del arreglo:
+```js
+data:"63"
+endAngle:0.7184041276811505
+index:0
+padAngle:0
+startAngle:0
+value:63
 ```
