@@ -1,4 +1,4 @@
-## Gráficos simples
+> [Wiki](Home) ▸ **Gráficos simples**
 
 ### Histograma
 **explicar de a menos líneas de código?
