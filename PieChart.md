@@ -20,3 +20,23 @@ return,36
 D3 asigna los nombres de los atributos a los que se encuentran en la primera fila del archivo CSV (_text_ y _frequency_). Se imprime en la consola cómo quedan guardados estos datos.
 
 Por último, se llama a la función que dibujará el PieChart usando los datos del archivo CSV.
+
+```js
+function dataViz_piechart(data) {
+	//obtenemos un array solo con las frecuencias
+	var frecuencias=[];
+	data.forEach(function(element) {
+		frecuencias.push(element.frequency);
+	});
+
+	//escala con colores
+	//https://github.com/d3/d3-scale/blob/master/README.md#schemeCategory10
+	console.log("Colores");
+	var colorScale = d3.scaleOrdinal(d3.schemeCategory20c);
+	console.log(d3.schemeCategory20c);
+	      
+	//piechart
+	console.log("PieChart");
+	pieChart = d3.pie()(frecuencias);
+	console.log(pieChart);
+```
