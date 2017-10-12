@@ -17,11 +17,14 @@ D3 asigna los nombres de los atributos a los que se encuentran en la primera fil
 console.log("Data: ");
 console.log(data);
 ```
+> Código completo en [piechart.html](https://github.com/lucascontreras/IN5530/blob/master/piechart.html)
 
 Por último, se llama a la función que dibujará el PieChart usando los datos del archivo CSV:
 ```js
 dataViz_piechart(data);
 ```
+> Código completo en [piechart.html](https://github.com/lucascontreras/IN5530/blob/master/piechart.html)
+
 La función se detalla a continuación:
 ```js
 function dataViz_piechart(data) {
