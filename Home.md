@@ -2,7 +2,7 @@
 
 Esta documentación busca guiar a los estudiantes del curso a lo largo del mismo, enfocándose principalmente en las herramientas de [D3.js](https://d3js.org/) utilizadas.
 
-# Recursos
+## Recursos
 * [Qué descargar](Qué-descargar)
 * [Componentes principales](Componentes-principales)
 * [Gráficos simples](Gráficos-simples)
