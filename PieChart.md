@@ -1,5 +1,7 @@
 > [Wiki](Home) ▸ **PieChart**
-> El código explicado en esta sección se encuentra en [piechart.html](https://github.com/lucascontreras/IN5530/blob/master/piechart.html)
+
+>El código explicado en esta sección se encuentra en [piechart.html](https://github.com/lucascontreras/IN5530/blob/master/piechart.html)
+
 En primer lugar, se cargan los datos provenientes del archivo [worddata.csv](https://github.com/lucascontreras/IN5530/blob/master/worddata.csv):
 ```
 text,frequency
