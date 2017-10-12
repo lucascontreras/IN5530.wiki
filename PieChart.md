@@ -1,4 +1,3 @@
-En primer lugar, se importan los datos a usar:
 ```js
 d3.csv("worddata.csv", function(data) {
 
@@ -9,7 +8,7 @@ d3.csv("worddata.csv", function(data) {
 
 });
 ```
-En primer lugar se cargan los datos provenientes del archivo _worddata.csv_:
+En primer lugar, se cargan los datos provenientes del archivo _worddata.csv_:
 ```
 text,frequency
 layout,63
