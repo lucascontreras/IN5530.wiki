@@ -1,3 +1,4 @@
+En primer lugar, se importan los datos a usar:
 ```js
 d3.csv("worddata.csv", function(data) {
 
