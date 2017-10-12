@@ -17,4 +17,4 @@ svg = d3.select("svg")
 		.attr("x", function(d,i) {return i * 60})
 		.attr("y", function(d) {return 600 - d.numero/2;})
 ```
-> Líneas de códigos después de ```js append("rect") ``` definen la altura de las barras, y la estética del gráfico.
+> Líneas de códigos después de ```append("rect")``` definen la altura de las barras, y la estética del gráfico.
