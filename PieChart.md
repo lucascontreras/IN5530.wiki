@@ -20,7 +20,7 @@ Por último, se llama a la función que dibujará el PieChart usando los datos d
 ```js
 dataViz_piechart(data);
 ```
-
+La función se detalla a continuación:
 ```js
 function dataViz_piechart(data) {
 	//obtenemos un array solo con las frecuencias
