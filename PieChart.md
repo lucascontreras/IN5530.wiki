@@ -55,3 +55,22 @@ padAngle:0
 startAngle:0
 value:63
 ```
+El siguiente código se encarga de dibujar lo anteriormente definido dentro del SVG:
+```js
+d3.select("#piechart")
+    .append("g")
+     	.attr("transform","translate(300,300)")
+    	.selectAll("path")
+     	.data(pieChart).enter()
+    		.append("path")
+	    		.attr("d", d3.arc()
+				.outerRadius(function(d, i) {
+					return 200;
+				})
+		    		.innerRadius(10)
+		    	)
+		    	.style("fill", function(d, i) {return colorScale(i)})
+		    	.style("opacity", .5)
+		    	.style("stroke", "black")
+		    	.style("stroke-width", "2px");
+```
