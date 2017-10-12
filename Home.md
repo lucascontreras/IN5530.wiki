@@ -6,3 +6,5 @@ Esta documentación busca guiar a los estudiantes del curso a lo largo del mismo
 * [Qué descargar](Qué-descargar)
 * [Componentes principales](Componentes-principales)
 * [Gráficos simples](Gráficos-simples)
+* [PieChart](PieChart)
+* [WordCloud](WordCloud)
