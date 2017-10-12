@@ -3,7 +3,7 @@
 ### Histograma
 ** explicar de a menos líneas de código?
 Finalmente,al incorporar todos estos elementos,se obtiene el resultado deseado :
-```Javascript
+```js
 svg = d3.select("svg")
 	.selectAll("rect")
 	.data(data)
@@ -17,4 +17,4 @@ svg = d3.select("svg")
 		.attr("x", function(d,i) {return i * 60})
 		.attr("y", function(d) {return 600 - d.numero/2;})
 ```
-> Líneas de códigos después de append("rect") definen la altura de las barras, y la estética del gráfico.
+> Líneas de códigos después de ```js append("rect") ``` definen la altura de las barras, y la estética del gráfico.
