@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Qué descargar**
+> [Wiki](Home) ▸ **Instalación**
 
 * [XAMPP](https://www.apachefriends.org/index.html)
 
