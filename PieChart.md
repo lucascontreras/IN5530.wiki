@@ -10,6 +10,8 @@ return,36
 ```js
 d3.csv("worddata.csv", function(data) {
 ```
+> Código completo en [piechart.html](https://github.com/lucascontreras/IN5530/blob/master/piechart.html)
+
 D3 asigna los nombres de los atributos a los que se encuentran en la primera fila del archivo CSV (_text_ y _frequency_). Se imprime en la consola cómo quedan guardados estos datos:
 ```js
 console.log("Data: ");
