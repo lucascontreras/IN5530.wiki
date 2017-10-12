@@ -17,6 +17,6 @@ data,47
 return,36
 ...
 ```
-D3 asigna los nombres de los atributos a los que se encuentran en la primera fila del archivo CSV (_text_ y _frequency_), se imprime en la consola cómo quedan guardados estos datos.
+D3 asigna los nombres de los atributos a los que se encuentran en la primera fila del archivo CSV (_text_ y _frequency_). Se imprime en la consola cómo quedan guardados estos datos.
 
 Por último, se llama a la función que dibujará el PieChart usando los datos del archivo CSV.
