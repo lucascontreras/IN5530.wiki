@@ -8,7 +8,7 @@ d3.csv("worddata.csv", function(data) {
 
 });
 ```
-En primer lugar se cargan los datos provenientes del archivo _worddata.csv_
+En primer lugar se cargan los datos provenientes del archivo _worddata.csv_:
 ```
 text,frequency
 layout,63
@@ -17,3 +17,6 @@ data,47
 return,36
 ...
 ```
+D3 asigna los nombres de los atributos a los que se encuentran en la primera fila del archivo CSV, se muestra en la consola cómo quedan guardados estos datos.
+
+Por último, se llama a la función que dibujará el PieChart usando los datos del archivo CSV.
