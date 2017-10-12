@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **PieChart**
+
 En primer lugar, se cargan los datos provenientes del archivo _worddata.csv_:
 ```
 text,frequency
