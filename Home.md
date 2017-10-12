@@ -10,10 +10,6 @@ Esta documentación busca guiar a los estudiantes del curso a lo largo del mismo
 # Instalación
 
 # Código
-## Componentes principales
-### SVG: Scalable Vector Graphics
-Representación de imágenes escalables,sujetas a interacción y animación.Se puede utilizar CSS,para editar las propiedades de un SVG.
-**Parece que esta sección no vale la pena
 ## Gráficos simples
 
 ### Histograma
