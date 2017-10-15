@@ -23,3 +23,14 @@ Con esto, se asignó draw() to "end",con lo cual el conjunto de datos ya procesa
 ````
 function draw(words) {
 ````
+Seleccionamos el svg de la nube y agregamos un g
+````
+var wordG = d3.select("#cloud").append("g")
+````
+
+Dentro de esta nueva variable wordG,se llama al índice que tenga la nube,y se traslada el grupo,en este caso,300 en el eje x y 300 en el eje y.
+````
+var wordG = d3.select("#cloud").append("g")
+	.attr("id", "wordCloudG")
+	.attr("transform","translate(300,300)");
+````
