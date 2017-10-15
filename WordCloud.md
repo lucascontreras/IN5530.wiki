@@ -35,7 +35,7 @@ var wordG = d3.select("#cloud").append("g")
 	.attr("transform","translate(300,300)");
 ````
 
-Se definen las características del texto?
+Con esto,se agrega cada palabra
 ```js
 wordG.selectAll("text")
         .data(words).enter()
