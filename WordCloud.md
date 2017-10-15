@@ -1,4 +1,5 @@
 > El código explicado en esta sección se encuentra en ...
+# Creación de una nube de palabras con d3
 
 Para crear una nube en d3,se necesita usar un layout que no está disponible en la librería d3 de Jason Davies
 
@@ -35,7 +36,7 @@ var wordG = d3.select("#cloud").append("g")
 	.attr("transform","translate(300,300)");
 ````
 
-Con esto,se agrega cada palabra
+Para agregar cada palabra a la nube:
 ```js
 wordG.selectAll("text")
         .data(words).enter()
@@ -51,12 +52,21 @@ wordG.selectAll("text")
 			})
 	.text(function(d) { return d.text; });
 ```
+Las funciones rotate y translate,vienen especificadas dentro del código de la nube (especificar nombre archivo).Todo el código hasta ahora,crea un elemento SVG,rotado y posicionado de acuerdo al código.
 
-Para visualizar dos colores de palabras,dada una condición,en este caso si estaba o no en el conjunto inicial de datos (?)
-Se anexa el bloque de código escrito a continuación,en wordG.selectAll("text")
+---foto---
+## Word cloud layout with key word highlighting
+
+Primero,se define el conjunto de palabras relevantes
+````js
+var keywords = ["layout", "zoom", "circle", "style", "append", "attr"]
+````
+Para visualizar dos colores de palabras,dada la condición de pertenencia a la variable keywords,se anexa el bloque de código escrito a continuación,en wordG.selectAll("text")
 ````js
 .style("fill", function(d) {
       console.log(keywords.indexOf(d.text));
-      return (keywords.indexOf(d.text) > -1 ? "red" : "black"); 
+      return (keywords.indexOf(d.text) > -1 ? "red" : "black"); //si la palabra aparece en la lista de palabras,será roja,sino,será negra
 	})   
 ````
+
+## Rotar palabras
