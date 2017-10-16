@@ -59,6 +59,8 @@ El siguiente código se encarga de dibujar lo anteriormente definido dentro del 
 ```js
 d3.select("#piechart")
     .append("g")
+```
+```js
      	.attr("transform","translate(300,300)")
     	.selectAll("path")
      	.data(pieChart).enter()
