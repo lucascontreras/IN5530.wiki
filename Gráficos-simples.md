@@ -44,3 +44,21 @@ svg = d3.select("svg")
 		.attr("y", function(d) {return 600 - d.numero/2;})
 ```
 > Líneas de códigos después de ```append("rect")``` definen la altura de las barras, y la estética del gráfico.
+
+### Leyenda
+Para las leyendas se debe añadir la librería correspondientes.
+``` js
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3-legend/2.24.0/d3-legend.js"></script>
+```
+Luego se puede ir añadiendo la leyenda al svg correspondiente.
+``` js 
+var fillScale = d3.scaleOrdinal() // escala del gráfico 
+				.domain(["Nombre"]) // Nombre de la leyenda
+				.range(["#2E9AFE"]) //color asignado a la leyenda
+
+			var legendA = d3.legendColor().scale(fillScale)
+			d3.select("svg")
+				.append("g")
+				.attr("transform", "translate(50, 30)") //se traslada la leyenda donde se necesite
+				.style("font-size", "30px") //tamaño de la letra de la leyenda
+				.call(legendA)
