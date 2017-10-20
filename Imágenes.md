@@ -22,4 +22,3 @@ d3.selectAll("image")
                             .attr("y", projectedPoint[1])
                             .style("display", display);
                     });
-``` js
