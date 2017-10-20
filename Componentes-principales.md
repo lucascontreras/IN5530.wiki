@@ -1,5 +1,9 @@
 > [Wiki](Home) ▸ **Componentes principales**
-### Estructura en HTML
+# Estructura inicial del código
+
+
+### Trabajar con D3 en HTML 
+Para incluir la librería D3 a HTML se debe incluir 
 
 ### Definir los datos que se utilizarán
 ** Hablar que se pueden usar json, csv, buscar otros. 
