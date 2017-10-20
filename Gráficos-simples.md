@@ -21,6 +21,12 @@ d3.select("svg") //Selecciona el svg en que se quiere trabajar
   .text("Escribir aquí el título"); 
 ```
 
+### Ejes
+Se pueden realizar diferentes tipos de ejes: 
+* .scaleLinear
+
+
+
 ### Histograma
 Finalmente,al incorporar todos estos elementos,se obtiene el resultado deseado :
 ```js
