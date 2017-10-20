@@ -13,11 +13,11 @@ d3.select("svg") //Selecciona el svg en que se quiere trabajar
   .attr("x", 350)  // Ubicación del texto en el eje x       
   .attr("y", 100)  // Ubicación del texto en el eje y 
   .attr("text-anchor", "middle")  // atributo para alinear texto en base a (x,y).
-                                  // Puede ser: start, middle o end
+                                  // Puede ser start, middle o end
   .style("font-size", "25px") // Tamaño del texto
   .style("font-style", "italic") // Fuente del texto
   .style("font-color", "#30CEDD") // Color del texto
-  .style("text-decoration", "underline") // Puede ser: underline, overline, line-through o blink
+  .style("text-decoration", "underline") // Puede ser underline, overline, line-through o blink
   .text("Escribir aquí el título"); ```
 
 ### Histograma
