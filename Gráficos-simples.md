@@ -23,7 +23,7 @@ d3.select("svg") //Selecciona el svg en que se quiere trabajar
 
 ### Ejes
 Se pueden realizar diferentes tipos de ejes: 
-* .scaleLinear
+* .scaleLinear: 
 
 
 
