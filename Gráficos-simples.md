@@ -1,7 +1,16 @@
 > [Wiki](Home) ▸ **Gráficos simples**
+Luego de incorporar el código del inicio en HTML para definir la estructura y estilo de los (o el) div con los que se trabajará, se comienza con el código en javascript para utilizar la librería D3. Se comienza utilizando la siguiente línea de código dentro del <body> de HTML. 
+```js
+<script type="text/javascript">
+```
+
+
+### Título del gráfico
+```js
+
+```
 
 ### Histograma
-**explicar de a menos líneas de código?
 Finalmente,al incorporar todos estos elementos,se obtiene el resultado deseado :
 ```js
 svg = d3.select("svg")
