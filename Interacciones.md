@@ -1,3 +1,5 @@
+### Clickear elemento
+### Mouse sobre elemento
 Primero se define el estilo del tooltip en el head.
 ``` js
 <style>
