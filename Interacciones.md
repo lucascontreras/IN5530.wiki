@@ -1,4 +1,32 @@
-## Clickear elemento
+## Clickear elemento.
+Para hacer clik en elemento de usa la función .on("click", función)
+El siguiente código hace que al seleccionar el elemento entregue información del elemento en una tabla que se define en un archivo modal.html.
+``` js 
+d3.selectAll("circle") // seleccionar elementos donde se hará click
+		.on("click", reviewClick); //función review que se define despúes
+
+	//cargamos el archivo modal
+	d3.text("modal.html", function(data) {
+	console.log(data);
+		d3.select("body")
+		.append("div") // Se agrega un div al body
+		.attr("id", "modal")
+		//.attr("transform","translate(800,800)")
+		.html(data) // es la data de la tabla
+	});
+
+//agregamos la data
+	function reviewClick(d) { // función
+
+	  d3.selectAll("td.data") // Se seleccionan todas las filas con la clase llamada data del archivo modal 
+	  	.data(d3.values(d)) // Se llama a los valores de los datos
+		
+	  	.html(function(p) { console.log(p); // se agrega la información de la data.
+	  		return p;
+	  	})
+		;
+	}
+	
 ## Mouse sobre elemento
 ### Tooltip
 Primero se define el estilo del tooltip en el head.
