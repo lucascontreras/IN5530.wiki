@@ -18,7 +18,7 @@ d3.selectAll("circle") // seleccionar elementos donde se hará click
 //agregamos la data
 	function reviewClick(d) { // función
 
-	  d3.selectAll("td.data") // Se seleccionan todas las filas con la clase llamada data del archivo modal 
+	  d3.selectAll("td.data") // Se seleccionan todas las columnas con la clase llamada data del archivo modal 
 	  	.data(d3.values(d)) // Se llama a los valores de los datos
 		
 	  	.html(function(p) { console.log(p); // se agrega la información de la data.
@@ -26,6 +26,18 @@ d3.selectAll("circle") // seleccionar elementos donde se hará click
 	  	})
 		;
 	}
+```
+A continuación se agrega el código del archivo modal el cual posee una tabla. Esta tabla contiene dos columnas y dos filas. La columna 2 tiene agrega una clase a cada fila 
+``` js 
+<table>
+    <tr>
+        <th>Titulo</th>
+    </tr>
+    <tr><td>Columna1Fila1</td><td class="data"></td></tr> 
+    <tr><td>Columna1Fila2</td><td class="data"></td></tr>
+ 
+</table>
+```
 	
 ## Mouse sobre elemento
 ### Tooltip
