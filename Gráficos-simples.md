@@ -23,7 +23,10 @@ d3.select("svg") //Selecciona el svg en que se quiere trabajar
 
 ### Ejes
 Se pueden realizar diferentes tipos de ejes: 
-* .scaleLinear: 
+* .scaleLinear: Crea escala lineal, es decir, con una escala basada en número según el dominio que se le de.
+* .scaleOrdinal: Crea escala ordinal, es decir, con una escala basada en nombres. 
+
+Para configurar los ejes de un Histograma 
 
 
 
@@ -46,19 +49,22 @@ svg = d3.select("svg")
 > Líneas de códigos después de ```append("rect")``` definen la altura de las barras, y la estética del gráfico.
 
 ### Leyenda
-Para las leyendas se debe añadir la librería correspondientes.
+Para las leyendas se debe añadir la librería correspondiente en el código inicial de HTML.
 ``` js
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3-legend/2.24.0/d3-legend.js"></script>
 ```
-Luego se puede ir añadiendo la leyenda al svg correspondiente.
+Luego se puede agregar el código para incorporar la leyenda al SVG correspondiente.
 ``` js 
-var fillScale = d3.scaleOrdinal() // escala del gráfico 
-				.domain(["Nombre"]) // Nombre de la leyenda
-				.range(["#2E9AFE"]) //color asignado a la leyenda
+var fillScale = d3.scaleOrdinal() // Se crea variable LegendScale que capture la escala con la que se trabajará
+                                    // Se utiliza .scaleOrdinal para clases ordinales
+     .domain(["Nombre"]) // Nombre de la Leyenda
+     .range(["#2E9AFE"]) // Color asignado a la leyenda
 
-			var legendA = d3.legendColor().scale(fillScale)
-			d3.select("svg")
-				.append("g")
-				.attr("transform", "translate(50, 30)") //se traslada la leyenda donde se necesite
-				.style("font-size", "30px") //tamaño de la letra de la leyenda
-				.call(legendA)
+var legend1 = d3.legendColor()
+     .scale(fillScale) 
+
+d3.select("svg")
+     .append("g")
+     .attr("transform", "translate(50, 30)") // se traslada la leyenda donde se necesite
+     .style("font-size", "30px") //tamaño de la letra de la leyenda
+     .call(legend1) // llama a la variable creada con el color y escala de leyenda
