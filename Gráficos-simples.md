@@ -8,8 +8,16 @@ Luego de añadir al inicio el código en HTML para definir la estructura y estil
 
 ### Título del gráfico
 ```js
-
-```
+d3.select("svg") //Selecciona el svg en que se quiere trabajar
+  .append("text") //Para indicar que se agregará un texto
+  .attr("x", 350)  // Ubicación del texto en el eje x       
+  .attr("y", 100)  // Ubicación del texto en el eje y 
+  .attr("text-anchor", "middle")  // atributo para alinear texto en base a (x,y). Puede ser: start, middle o end
+  .style("font-size", "25px") // Tamaño del texto
+  .style("font-style", "italic") // Fuente del texto
+  .style("font-color", "#30CEDD") // Color del texto
+  .style("text-decoration", "underline")  // Puede ser: underline, overline, line-through o blink
+  .text("Escribir aquí el título"); ```
 
 ### Histograma
 Finalmente,al incorporar todos estos elementos,se obtiene el resultado deseado :
