@@ -7,4 +7,9 @@
 ### SVG: Scalable Vector Graphics
 Representación de imágenes escalables,sujetas a interacción y animación.Se puede utilizar CSS,para editar las propiedades de un SVG.
 
+Para definirlo, se debe agregar una línea al código HTML dentro del `<body>`. Se puede trabajar con más de un SVG para mostrar diferentes cosas en la misma página. 
+`<div id="viz">
+		<svg width="900" height="900"></svg>
+	</div>`
+
 ### Funciones 
