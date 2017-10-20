@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Gráficos simples**
 
-Luego de incorporar el código del inicio en HTML para definir la estructura y estilo de los (o el) div con los que se trabajará, se comienza con el código en javascript para utilizar la librería D3. Se comienza utilizando la siguiente línea de código dentro del <body> de HTML. 
+Luego de incorporar el código del inicio en HTML para definir la estructura y estilo de los (o el) div con los que se trabajará, se comienza con el código en javascript para utilizar la librería D3. Se comienza utilizando la siguiente línea de código dentro del `<body>` de HTML. 
 ```js
 <script type="text/javascript">
 ```
