@@ -18,7 +18,8 @@ d3.select("svg") //Selecciona el svg en que se quiere trabajar
   .style("font-style", "italic") // Fuente del texto
   .style("font-color", "#30CEDD") // Color del texto
   .style("text-decoration", "underline") // Puede ser underline, overline, line-through o blink
-  .text("Escribir aquí el título"); ```
+  .text("Escribir aquí el título"); 
+```
 
 ### Histograma
 Finalmente,al incorporar todos estos elementos,se obtiene el resultado deseado :
