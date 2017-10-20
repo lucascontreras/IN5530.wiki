@@ -1,4 +1,5 @@
 Las imágenes que se cargan preferiblemente deben ser en png.
+``` js
 d3.select("#svg").selectAll("images")// se llama a la id del svg
                 .data(cities).enter() // cities es la variable que tiene la data
                 .append("svg:image")
@@ -21,3 +22,4 @@ d3.selectAll("image")
                             .attr("y", projectedPoint[1])
                             .style("display", display);
                     });
+``` js
