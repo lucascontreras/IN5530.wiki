@@ -75,7 +75,6 @@ d3.select("svg")
 	.attr("id", "xAxisG")
 	.attr("transform", "translate(35,600)")
         .call(xAxis);
-
 ```
 
 ### Histograma
@@ -87,15 +86,15 @@ svg = d3.select("svg") // Seleccionamos svg en el que se dibujará
 	.data(data)
 	.enter().append("rect")
 		.attr("width",50)
-		.attr("height", function(d) { return d.numero/2; })
-		.style("fill", "blue")
-		.style("stroke", "red")
-		.style("stroke-width", "1px")
+		.attr("height", function(d) { return d.cantidad/2; })
+		.style("fill", "blue") // color del relleno
+		.style("stroke", "red") // color de la línea 
+		.style("stroke-width", "1px") //tamaño de la línea de los rectángulos
 		.style("opacity", .25)
 		.attr("x", function(d,i) {return i * 60})
-		.attr("y", function(d) {return 600 - d.numero/2;})
+		.attr("y", function(d) {return 600 - d.cantidad/2;})
 ```
-> Líneas de códigos después de ```append("rect")``` definen la altura de las barras, y la estética del gráfico.
+> Líneas de códigos después de ```append("rect")``` definen la altura de las barras, y la estética del gráfico. La variable d.cantidad es el atributo cantidad de la data entregada. 
 
 ### Leyenda
 Para las leyendas se debe añadir la librería correspondiente en el código inicial de HTML.
