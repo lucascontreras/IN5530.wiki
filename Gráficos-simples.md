@@ -27,7 +27,7 @@ Se pueden realizar diferentes tipos de ejes:
 * .scaleOrdinal: Crea escala ordinal, es decir, con una escala basada en nombres. 
 
 Para realizar los ejes de un Histograma, primero de deben configurar dichos ejes.
-
+```js
 // ------------------------ EJE Y ----------------------------------------
 // Escala eje Y
 var yScale = d3.scaleLinear()
