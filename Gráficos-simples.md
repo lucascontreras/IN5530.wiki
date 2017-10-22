@@ -59,20 +59,30 @@ var xScale = d3.scaleBand()
 var xAxis = d3.axisBottom()
        .scale(xScale);
 ```
+Luego de configurarlos, recién se dibujan
 
 ```js
-//se dibuja el eje, y ojo que se usa translate
+// Dibujar eje Y 
+d3.select("svg") // Se selecciona svg en el que se dibujará
+	.append("g")
+	.attr("id", "yAxisG") // Se define id
+	.attr("transform", "translate(650,150)") //Para trasladar el dibujo del eje
+	.call(yAxis); // Llama a la variable yAxis creada antes para que se ejecute
+
+//Dibujar eje X
 d3.select("svg")
 	.append("g")
-	.attr("id", "yAxisG")
-	.attr("transform", "translate(650,150)")
-	.call(yAxis);
+	.attr("id", "xAxisG")
+	.attr("transform", "translate(35,600)")
+        .call(xAxis);
+
 ```
 
 ### Histograma
-Finalmente,al incorporar todos estos elementos,se obtiene el resultado deseado :
+Finalmente, ya incorporados todos los elementos anteriores se pueden dibujar las barras con la figura "rect" que es un rectángulo. Para dibujarlas se debe definir su ancho y alto para cada categoría que considera el eje X.
+
 ```js
-svg = d3.select("svg")
+svg = d3.select("svg") // Seleccionamos svg en el que se dibujará
 	.selectAll("rect")
 	.data(data)
 	.enter().append("rect")
