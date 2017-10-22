@@ -26,9 +26,48 @@ Se pueden realizar diferentes tipos de ejes:
 * .scaleLinear: Crea escala lineal, es decir, con una escala basada en número según el dominio que se le de.
 * .scaleOrdinal: Crea escala ordinal, es decir, con una escala basada en nombres. 
 
-Para configurar los ejes de un Histograma 
+Para realizar los ejes de un Histograma, primero de deben configurar dichos ejes.
 
+// ------------------------ EJE Y ----------------------------------------
+// Escala eje Y
+var yScale = d3.scaleLinear()
+        .domain([0,440]) // La escala del eje será de 0 a 440
+        .range([450,0]); // Para transformar un punto de la data en coordenada de un pixel
 
+// Configuración eje Y 
+var yAxis  = d3.axisLeft() //Ubicación del eje será a la izquierda
+                           // Puede ser Left, Right, Bottom o Top
+        .scale(yScale)     // Se define la escala que se configuró antes
+	.ticks(5)          // Cantidad de marcas que aparecerán en el eje
+	.tickSize(600);    // Largo de las líneas para formar una gravilla 
+
+// ----------------  EJE X ------------------------------------------------
+// Primero queremos guardar en un array las categoría que queremos que aparezcan en el eje X
+
+var nombres=[]; // Arreglo vació para guardar los nombres
+
+data.forEach(function(element) { // Recorremos data por elemento para obtener los nombres
+nombres.push(element.name); // Va agregando al array nombres según el atributo "name" del elemento
+});
+
+// Escala Eje X
+var xScale = d3.scaleBand()
+       .domain(nombres)
+       .range([0,600]);
+
+// Configuración Eje X
+var xAxis = d3.axisBottom()
+       .scale(xScale);
+```
+
+```js
+//se dibuja el eje, y ojo que se usa translate
+d3.select("svg")
+	.append("g")
+	.attr("id", "yAxisG")
+	.attr("transform", "translate(650,150)")
+	.call(yAxis);
+```
 
 ### Histograma
 Finalmente,al incorporar todos estos elementos,se obtiene el resultado deseado :
