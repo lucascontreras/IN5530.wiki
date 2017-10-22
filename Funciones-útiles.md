@@ -1,5 +1,5 @@
 # Resaltar una región del SVG
-```
+```js
 function highlightRegion(d,i) {
 d3.select(this)
 	.select("rect") // Para un gráfico que se está trabajando con rectángulos, cambia el rectángulo
@@ -20,7 +20,7 @@ reviewG.on("mouseover", highlightRegion); //Donde reviewG es cada grupo de la da
 
 ```
 
-```
+```js
 function unHighlight() {
 		 		d3.selectAll("g.reviewG")
 		 			.select("rect")
