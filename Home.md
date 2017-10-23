@@ -5,6 +5,7 @@ Esta documentación busca guiar a los estudiantes del curso a lo largo del mismo
 ## Recursos
 * [Instalación](Instalación)
 * [Componentes principales](Componentes-principales)
+* [Funciones útiles](Funciones-útiles)
 * [Gráficos simples](Gráficos-simples)
 * [PieChart](PieChart)
 * [WordCloud](WordCloud)
