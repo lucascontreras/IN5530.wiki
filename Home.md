@@ -9,3 +9,5 @@ Esta documentación busca guiar a los estudiantes del curso a lo largo del mismo
 * [Gráficos simples](Gráficos-simples)
 * [PieChart](PieChart)
 * [WordCloud](WordCloud)
+* [Imágenes](Imágenes)
+* [Interacciones](Interacciones)
