@@ -13,10 +13,32 @@ O incluir una línea de código con el archivo d3.v3.min.js que llama a la libre
 
 ##Incorporar CSS 
 
-## Definir los datos que se utilizarán
-** Hablar que se pueden usar json, csv, buscar otros. 
+Un ejemplo para agregar un estilo CSS a lo que se está programando
+```js
+<style type="text/css">
+	#modal {
+	position:fixed;
+	left:200px;
+	top:250px;
+	z-index:1;
+	background: white;
+	border: 1px black solid;
+	box-shadow: 10px 10px 5px #888888;
+	width: 500px;
+	height: 300px;
+	overflow: scroll;
+	visibility: hidden;
+        font-style: italic;
+	}
+</style>
+```
 
-### SVG: Scalable Vector Graphics
+## Definir los datos que se utilizarán
+D3 puede leer diferentes archivos, dentro de ellos está:
+* csv `d3.csv("archivo.csv", function)`
+* JSON `d2.json(archivo.json, function)`
+
+## SVG: Scalable Vector Graphics
 Representación de imágenes escalables,sujetas a interacción y animación.Se puede utilizar CSS,para editar las propiedades de un SVG.
 
 Para definirlo, se debe agregar una línea al código HTML dentro de `<body>`. Se puede trabajar con más de un SVG para mostrar diferentes cosas en la misma página y el 'width' y 'height' son editables y estipulan el tamaño del svg. 
