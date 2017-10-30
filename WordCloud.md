@@ -14,9 +14,8 @@ Primero se define el elemento d3.layout.cloud(),asignándole dimensiones ([600, 
 d3.layout.cloud().size([600, 600])
 
 ```
-Se modifica este elemento a través de,las siguientes funciones? :
 
-Asigna la data al layout de la nube,usando .words()
+Se asigna la data al layout de la nube,usando .words()
 ```js
 .words(data)
 ```
@@ -28,21 +27,10 @@ Se asigna el tamaño de cada palabra,usando nuestra escala
 ```js
 .fontSize(function(d) { return wordScale(d.frequency); }) 
 ```
-
 Cuando se termina de inicializar el layout de la nube,se activa "end" asociado a la función draw
 ```js
 .on("end", draw)
 ```
-
-```js
-d3.layout.cloud().size([600, 600])
-        .words(data)//Asigna la data al layout de la nube,usando .words()
-	.rotate(function(d) { return d.text.length > 5 ? 0 : 85; })
-	.fontSize(function(d) { return wordScale(d.frequency); }) //Asigna el tamaño de cada palabra,usando nuestra escala
-	.on("end", draw)//Cuando se termina de inicializar el layout de la nube,se activa "end" asociado a la función draw
-	.start();
-```
-
 Quedando el bloque completo de la siguiente forma:
 ```js
 d3.layout.cloud().size([600, 600])
@@ -52,7 +40,7 @@ d3.layout.cloud().size([600, 600])
 	.on("end", draw)//Cuando se termina de inicializar el layout de la nube,se activa "end" asociado a la función draw
 	.start();
 ```
-Con esto, se asignó draw() to "end",con lo cual el conjunto de datos ya procesados,se convierte el la variable words
+Con esto, se asigna draw() to "end",con lo cual el conjunto de datos ya procesados,se convierte el la variable words
 
 ````js
 function draw(words) {
