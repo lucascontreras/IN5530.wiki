@@ -36,8 +36,8 @@ Quedando el bloque completo de la siguiente forma:
 d3.layout.cloud().size([600, 600])
         .words(data)//Asigna la data al layout de la nube,usando .words()
 	.rotate(function(d) { return d.text.length > 5 ? 0 : 85; })
-	.fontSize(function(d) { return wordScale(d.frequency); }) //Asigna el tamaño de cada palabra,usando nuestra escala
-	.on("end", draw)//Cuando se termina de inicializar el layout de la nube,se activa "end" asociado a la función draw
+	.fontSize(function(d) { return wordScale(d.frequency); }) 
+	.on("end", draw)
 	.start();
 ```
 Con esto, se asigna draw() to "end",con lo cual el conjunto de datos ya procesados,se convierte el la variable words
