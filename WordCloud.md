@@ -3,7 +3,7 @@
 
 Para crear una nube en d3,se necesita usar un layout que no está disponible en la librería d3 de Jason Davies
 
-Se asigna una escala para las fuentes,en vez de asignar números de forma aislada.En este caso se utiliza una escala linear,que para todo elemento del dominio (valores entre 0 y 100) ,devuelve un elemento en el rango (valor entre cero y 100).El dominio si o si,debe estar compuesto por números,a diferencia del rango. //entonces esta línea sería lo mismo que escribir wordScale=d3.scaleLinear()??
+Se asigna una escala para las fuentes,en vez de asignar números de forma aislada.En este caso se utiliza una escala linear,que para todo elemento del dominio (valores entre 0 y 100) ,devuelve un elemento en el rango (valor entre cero y 100). //entonces esta línea sería lo mismo que escribir wordScale=d3.scaleLinear()??
 
 ```js
 wordScale=d3.scaleLinear().domain([0,100]).range([0,100]);
