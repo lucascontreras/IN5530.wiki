@@ -12,11 +12,14 @@ Utilizado para combinar filas de dos o más tablas,según una columna en común
 
 ## Sintaxis del Inner Join
 ![Distintos tipos de Join](https://www.w3schools.com/sql/img_innerjoin.gif)
-``sql
+```sql
+
 SELECT column_name(s)
 FROM table1
-INNER JOIN table2 ON table1.column_name = table2.column_name;``
+INNER JOIN table2 ON table1.column_name = table2.column_name;
 
+```
+Devuelve los elementos de la columna column_name,provenientes de la intersección de table1 con table2.Según la columna en común 'column_name'
 ## Consideraciones generales
 
 Evaluar las consultas SQL puede ser costoso en términos de tiempo:
