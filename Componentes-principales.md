@@ -57,7 +57,4 @@ Agrupación de elementos svg,que no tiene representación gráfica.Se utiliza pa
 </g>
 ```
 
-## Path
-
-# Funciones 
 
