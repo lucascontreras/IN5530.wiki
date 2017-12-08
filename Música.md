@@ -4,7 +4,7 @@ js´´´
     <script src="d3-scale-chromatic.min.js"></script>
 ´´´
 Luego en el cuerpo del código se agregan los siguientes botones, que nos permitirán subir y bajar el volumen, estos deben añadirse en un div.
-js´´´´
+js´´´
 <div id="panel">
       <button onclick="document.getElementById('audioElement').volume+=0.1">Increase Volume</button>
       <button onclick="document.getElementById('audioElement').volume-=0.1">Decrease Volume</button>
@@ -12,7 +12,7 @@ js´´´´
 ´´´
 Ahora se agrega el audio en el body.
 Para mayor información puede visitar los siguientes links. https://www.bignerdranch.com/blog/music-visualization-with-d3-js/ https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
-js´´´´
+js´´´
  <script>
         d3.select("body")
           .insert("audio")
