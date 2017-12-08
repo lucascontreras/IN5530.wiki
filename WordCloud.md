@@ -1,9 +1,9 @@
 > El código explicado en esta sección se encuentra en ...
 # Creación de una nube de palabras con d3
 
-Para crear una nube en d3,se necesita usar un layout que no está disponible en la librería d3 de Jason Davies
+Para crear una nube en d3,se necesita usar un layout, disponible en ...
 
-Se asigna una escala para el tamaño de las letras,en vez de asignar números de forma aislada.En este caso se utiliza una escala linear,que para todo elemento del dominio (valores entre 0 y 100) ,devuelve un elemento en el rango (valor entre cero y 100). //entonces esta línea sería lo mismo que escribir wordScale=d3.scaleLinear()??
+Se asigna una escala para el tamaño de las letras,en vez de utilizar números de forma aislada. En este caso se utiliza una escala linear.
 
 ```js
 wordScale=d3.scaleLinear().domain([0,100]).range([0,100]);
@@ -23,7 +23,7 @@ Se rotan las palabras en 85°
 ```js
 .rotate(function(d) { return d.text.length > 5 ? 0 : 85; })
 ```
-Se asigna el tamaño de cada palabra,usando nuestra escala
+Se asigna el tamaño de cada palabra, usando nuestra escala
 ```js
 .fontSize(function(d) { return wordScale(d.frequency); }) 
 ```
@@ -40,7 +40,7 @@ d3.layout.cloud().size([600, 600])
 	.on("end", draw)
 	.start();
 ```
-Con esto, se asigna draw() to "end",con lo cual el conjunto de datos ya procesados,se convierte el la variable words
+Con esto, se asigna draw() to "end", con lo cual el conjunto de datos ya procesados,se convierte en la variable de la función draw, definida a continuación.
 
 ````js
 function draw(words) {
@@ -50,7 +50,8 @@ Seleccionamos el svg de la nube y agregamos un g
 var wordG = d3.select("#cloud").append("g")
 ````
 
-Dentro de esta nueva variable wordG,se llama al índice que tenga la nube,y se traslada el grupo,en este caso,300 en el eje x y 300 en el eje y.
+Dentro de esta nueva variable wordG, se llama la nube, y se traslada el grupo en su conjunto, en este caso, 300 en el eje x y 300 en el eje y.
+
 ````js
 var wordG = d3.select("#cloud").append("g")
 	.attr("id", "wordCloudG")
@@ -73,21 +74,22 @@ wordG.selectAll("text")
 			})
 	.text(function(d) { return d.text; });
 ```
-Las funciones rotate y translate,vienen especificadas dentro del código de la nube (especificar nombre archivo).Todo el código hasta ahora,crea un elemento SVG,rotado y posicionado de acuerdo al código.
+Las funciones rotate y translate, vienen especificadas dentro del código de la nube.Todo el código hasta ahora, crea un elemento SVG, rotado y posicionado de acuerdo al código, generando la siguiente visualización:
 
----foto---
+![Visuaiazión de la nube de palabras sin highlight](https://github.com/lucascontreras/IN5530/blob/master/wordcloud%20sin%20highlight.jpg)
+
+
 ## Word cloud layout with key word highlighting
 
-Primero,se define el conjunto de palabras relevantes
+Primero,se define el conjunto de palabras relevantes que se quieren resaltar.
 ````js
 var keywords = ["layout", "zoom", "circle", "style", "append", "attr"]
 ````
-Para visualizar dos colores de palabras,dada la condición de pertenencia a la variable keywords,se anexa el bloque de código escrito a continuación,en wordG.selectAll("text")
+Para visualizar dos colores de palabras, se anexa el bloque de código escrito a continuación,en wordG.selectAll("text")
 ````js
 .style("fill", function(d) {
       console.log(keywords.indexOf(d.text));
       return (keywords.indexOf(d.text) > -1 ? "red" : "black"); //si la palabra aparece en la lista de palabras,será roja,sino,será negra
 	})   
 ````
-
-## Rotar palabras
+![Nube de palabras con highlight](https://github.com/lucascontreras/IN5530/blob/master/wordcloud%20con%20highlight.jpg)
