@@ -1,5 +1,5 @@
 # SQL:
-Siglas para: Structured Query Language , es un lenguaje para realizar consultas sobre bases de datos
+Siglas para Structured Query Language , es un lenguaje para realizar consultas sobre bases de datos
 
 ## Join
 Utilizado para combinar filas de dos o más tablas,según una columna en común
@@ -19,10 +19,7 @@ FROM table1
 INNER JOIN table2 ON table1.column_name = table2.column_name;
 
 ```
-Devuelve los elementos de la columna column_name,provenientes de la intersección de table1 con table2.Según la columna en común 'column_name'
-## Consideraciones generales
-
-Evaluar las consultas SQL puede ser costoso en términos de tiempo:
+Devuelve los elementos de la columna column_name, provenientes de la intersección de table1 con table2. Según la columna en común 'column_name'
 
 
 
