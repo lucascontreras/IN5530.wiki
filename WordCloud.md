@@ -5,7 +5,7 @@ Para crear una nube en d3,se necesita usar un layout, disponible en ...
 
 Se asigna una escala para el tamaño de las letras,en vez de utilizar números de forma aislada. En este caso se utiliza una escala linear.
 
-```js
+```js 
 wordScale=d3.scaleLinear().domain([0,100]).range([0,100]);
 ```
 
