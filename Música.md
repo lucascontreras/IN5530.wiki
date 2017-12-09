@@ -22,10 +22,11 @@ Para mayor información puede visitar los siguientes links. https://www.bignerdr
         //guardamos el elemento donde está el audio
         var audioElement = d3.select("#audioElement").node(); //Es neceario poner el node, porque o si no no se selecciona el elemento. Sin el node entrega un objeto 
 		//var audioElement= document.getElementById('audioElement’); //La diferencia de esta linea con la de arriba es que esta no trabaja con d3.
-
-        //creamos boton para darle play
-        d3.select("#panel") //cualquier elemnto de la id panel
-          .append("button") //se agrega boton que da play a la canción
+ ```
+Se crean los botones de play y pausa, que son función de javascript. Luego se crean estas funciones.
+```js
+        d3.select("#panel") //cualquier elemento de la id panel
+          .append("button") 
             .attr("id","play")
             .text("Play")
             .on("click",play);
@@ -35,7 +36,7 @@ Para mayor información puede visitar los siguientes links. https://www.bignerdr
           .append("button")
             .attr("id","pause")
             .text("Pause")
-            .on("click",pause); //pause, función de javascript
+            .on("click",pause);
 
         function play(){
           //necesitamos el DOM element, para eso usamos el node.
@@ -46,25 +47,25 @@ Para mayor información puede visitar los siguientes links. https://www.bignerdr
           //necesitamos el DOM element, para eso usamos el node.
           d3.select("#audioElement").node().pause();
         }
-
-        //https://developer.mozilla.org/es/docs/Web/API/AudioContext
-        //audio context nos sirve para procesar el audio. No se edita
-        var audioCtx = new (window.AudioContext || window.webkitAudioContext)(); //primero es el estandar, y el segundo es el que existia antes, y esta un poco obsoleto
+  ```
+Se procesa el audio, en donde el analyser permite obtener el tiempo y la frecuencia. Para mas información https://developer.mozilla.org/es/docs/Web/API/AudioContext
+        ```js
+        var audioCtx = new (window.AudioContext || window.webkitAudioContext)(); //primero es el estándar, y el segundo es el que existía antes, y esta un poco obsoleto
         
         //indicamos la fuente, tiene que ser un elemento del DOM
         var audioSrc = audioCtx.createMediaElementSource(audioElement);
 
-        //sirve para tener el tiempo y la frecuencia
         var analyser = audioCtx.createAnalyser(); 
 
         // Vincula nuestro analizador a la fuente.
         audioSrc.connect(analyser);
         audioSrc.connect(audioCtx.destination);
-
-        //https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/Objetos_globales/Uint8Array
+```
+Posteriormente  se crea un array, en donde los elementos representaran las columnas. https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/Objetos_globales/Uint8Array
+```js 
         //representan un array de enteros sin signo de 8 bit
         var frequencyData = new Uint8Array(200); //cantidad de columnas. Unit8array crea quary con 200 elementos, tiene puros 0
-        //var frequencyData = new Uint8Array(analyser.frequencyBinCount); //muchas barras, maximo de elementos del analyzer 1024
+        //var frequencyData = new Uint8Array(analyser.frequencyBinCount); //muchas barras, máximo de elementos del analyzer 1024
 
         //creamos el svg
         var svgHeight = '300';// alto
@@ -75,11 +76,11 @@ Para mayor información puede visitar los siguientes links. https://www.bignerdr
                       .attr('width', svgWidth);
 
         var barPadding = '0';// sirve para dar espacio entre barras
-
-        //inicialmente la data son solo ceros, se crea estado inicial, donde se va a modificar
-        
-        svg.selectAll('rect') //rectángulos con puros 0, porque no hay
-           .data(frequencyData)// se le asignan data a rectángulos que no existen
+``` 
+Se debe inicializar la data, en donde al comienzo tendrá solo ceros, el cual se va a ir modificando. 
+    
+        svg.selectAll('rect') //se seleccionan los rectángulos, que no existen aun 
+           .data(frequencyData)// se le asignan data a rectángulos que aun no se crean
            .enter() //enter crea los elementos
              .append('rect')// se crea el rectángulo por cada trozo de data solo
              .attr('x', function (d, i) {
@@ -92,8 +93,9 @@ Para mayor información puede visitar los siguientes links. https://www.bignerdr
                       .range(d3.schemePiYG[10]); //tipo de colores
 					//.range(d3.schemeSpectral[10]);// otro tipo de color
 
-        //creamos la función que actualiza las barras
-		
+ ```
+Se crea la función que va actualizando las barras 
+
 		function renderChart() {
 
            //obtenemos la frecuencia y se la damos al array
