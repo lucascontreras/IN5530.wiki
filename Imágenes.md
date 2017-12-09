@@ -15,7 +15,7 @@ En el caso de querer añadir la imagen en un mapa, se debe añadir la siguiente 
                     .attr('height', 100); // alto de la imagen
 ````
 Si es que se tienen añadido un zoom se debe agregar a este lo que se encuentra a continuación
-
+````js
 d3.selectAll("image")
                     .each(function(d, i) {
                         var projectedPoint = projection([d.x, d.y]); //projection es la proyección en caso de ser un mapa
