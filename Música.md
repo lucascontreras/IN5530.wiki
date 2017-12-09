@@ -168,4 +168,4 @@ function renderChart() {
         }
 ````
 Este resulta lo siguiente
-![musica con circulos] (https://github.com/lucascontreras/IN5530/blob/master/musica%20circulos.png)
+![Musica con circulos](https://github.com/lucascontreras/IN5530/blob/master/musica%20circulos.png)
