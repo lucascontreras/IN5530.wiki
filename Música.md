@@ -49,7 +49,7 @@ Se crean los botones de play y pausa, que son función de javascript. Luego se c
         }
   ```
 Se procesa el audio, en donde el analyser permite obtener el tiempo y la frecuencia. Para mas información https://developer.mozilla.org/es/docs/Web/API/AudioContext
-        ```js
+```js
         var audioCtx = new (window.AudioContext || window.webkitAudioContext)(); //primero es el estándar, y el segundo es el que existía antes, y esta un poco obsoleto
         
         //indicamos la fuente, tiene que ser un elemento del DOM
@@ -78,7 +78,7 @@ Posteriormente  se crea un array, en donde los elementos representaran las colum
         var barPadding = '0';// sirve para dar espacio entre barras
 ``` 
 Se debe inicializar la data, en donde al comienzo tendrá solo ceros, el cual se va a ir modificando. 
-    
+```js    
         svg.selectAll('rect') //se seleccionan los rectángulos, que no existen aun 
            .data(frequencyData)// se le asignan data a rectángulos que aun no se crean
            .enter() //enter crea los elementos
@@ -95,7 +95,7 @@ Se debe inicializar la data, en donde al comienzo tendrá solo ceros, el cual se
 
  ```
 Se crea la función que va actualizando las barras 
-
+```js
 		function renderChart() {
 
            //obtenemos la frecuencia y se la damos al array
