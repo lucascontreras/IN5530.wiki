@@ -87,13 +87,19 @@ Se debe inicializar la data, en donde al comienzo tendrá solo ceros, el cual se
                 return i * (svgWidth / frequencyData.length); //Para que quepa la frecuencia en el largo del svg
              })
              .attr('width', svgWidth / frequencyData.length - barPadding) //ancho, un pixel de separación entre cada rectángulo.
-       	  
+
         var color = d3.scaleQuantize()
                       .domain([0, 255])//el dominio ve los colores, el analyzer entrega valores normalizados entre 0 y 255
                       .range(d3.schemePiYG[10]); //tipo de colores
 					//.range(d3.schemeSpectral[10]);// otro tipo de color
 
  ```
+En caso de que se quieran añadir colores a mano se debe modificar la siguiente fila
+````js
+var color = d3.scaleQuantize()
+                      .domain([0, 255])
+                      .range([ "#7fc97f", "#beaed4", "#fdc086", "#ffff99", "#386cb0", "#f0027f", "#bf5b17", "#666666" ] ); //colores escogidos
+````
 Se crea la función que va actualizando las barras 
 ```js
 		function renderChart() {
@@ -125,4 +131,41 @@ Se crea la función que va actualizando las barras
 ```
 Lo anterior se ve de la siguiente forma 
 
-![Musica con barras](https://github.com/lucascontreras/IN5530/blob/master/Screenshot_1.png)
+![Musica con barras](https://raw.githubusercontent.com/lucascontreras/IN5530/master/Screenshot_1.png)
+
+En caso de querer cambiar las barras por círculos, se debe cambiar rect por circle y también cambiar el alto por el radio como se muestra a continuación:
+```js
+ svg.selectAll('circle') 
+           .data(frequencyData)
+           .enter() 
+             .append('circle')
+            // .attr('x', function (d, i) {
+              // return i * (svgWidth / frequencyData.length);
+             .attr("transform", function (d,i) {
+ 			return "translate(" + (i * (svgWidth / frequencyData.length)) + ", 200)"
+			 })
+             //.attr('r', svgWidth / frequencyData.length - barPadding) 
+````
+También se debe tener en cuenta modificar la función de renderchart
+````js
+function renderChart() { 
+           analyser.getByteFrequencyData(frequencyData);
+          
+           svg.selectAll('circle')
+              .data(frequencyData)
+                //.transition()
+				.attr('y', function(d) {
+                //.attr('y1', function(d) {
+                   return svgHeight - d;
+                })
+				.attr('r', function(d) { 
+                //.attr('y2', function(d) {
+                   return d-100;
+                })
+                .style('fill', function(d) {
+                  return color(d);
+                });
+        }
+````
+Este resulta lo siguiente
+![musica con circulos] (https://raw.githubusercontent.com/lucascontreras/IN5530/master/musica%20circulos.png)
