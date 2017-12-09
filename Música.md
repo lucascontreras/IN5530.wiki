@@ -124,4 +124,4 @@ Se crea la función que va actualizando las barras
     </script>
 ´´´
 Lo anterior se ve de la siguiente forma 
-![Musica ](
+![Musica ](https://github.com/lucascontreras/IN5530/blob/master/Screenshot_1.png)
