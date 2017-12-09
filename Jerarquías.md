@@ -98,6 +98,9 @@ Se añaden los círculos y el texto en cada nodo
 Se obtiene lo siguiente
 ![red hacia abajo](https://github.com/lucascontreras/IN5530/blob/master/red%20abajo.png)
 
+Como vemos el árbol no queda muy bien, por lo que se trata de colocar las lineas al lado
+
+
 Si se quiere colocar los nodos hacia el lado se debe cambiar la linea de translate en donde se dibujan los nodos, por lo siguiente.
 ````js
 return 'translate('+d.y+','+d.x+')'
