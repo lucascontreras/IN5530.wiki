@@ -35,7 +35,7 @@ Se usa promise para cargar los dos csv con la data
           //luego de cargar, usamos la funcion createForceLayout que se crea después 
           createForceLayout(resolve[0], resolve[1]);
         });
-```
+````
 La data en los archivos es la siguiente, donde source y target son los arcos.
 ![data1](https://github.com/lucascontreras/IN5530/blob/master/data1.png)
 ![data2](https://github.com/lucascontreras/IN5530/blob/master/data%202.png)
