@@ -134,3 +134,15 @@ Ahora se obtiene el angulo y el valor
       
 ````
 ![cont](https://github.com/lucascontreras/IN5530/blob/master/chort%20clase.png)
+
+Con la siguiente matriz
+````js
+   var matrix = [
+        [11975,  5871, 8916, 2868],
+        [ 1951, 10048, 2060, 6171],
+        [ 8010, 16145, 8090, 8045],
+        [ 1013,   990,  940, 6907]
+      ];
+````
+Se obtiene el siguiente chord.
+![chord2](https://github.com/lucascontreras/IN5530/blob/master/propuesto.png)
