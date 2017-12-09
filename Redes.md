@@ -23,7 +23,7 @@ Se crea una escala ordinal que se guarda en variable rolescale
         .range(["#75739F", "#41A368", "#FE9922"]);//colores
 ````
 Se usa promise para cargar los dos csv con la data 
-     ````js
+````js
       var PromiseWrapper = d => new Promise(resolve => d3.csv(d, p => resolve(p)));
       
       Promise
