@@ -83,7 +83,6 @@ Para ir cambiando el radio interno se realiza de la siguiente forma:
 .innerRadius(function(d, i) { 
 	return (i+30);})
 ````
-
-En el siguiente también se cambio el color.
+Quedando como se muestra en la siguiente figura, donde también se cambio el color.
 ![radiomin](https://github.com/lucascontreras/IN5530/blob/master/radiomod.png)
 			    		
