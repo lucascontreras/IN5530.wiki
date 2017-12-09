@@ -122,7 +122,7 @@ Se crea la función que va actualizando las barras
         d3.timer(renderChart) //actualiza constantemente la función
 
     </script>
-´´´
+```
 Lo anterior se ve de la siguiente forma 
 
 ![Musica con barras](https://github.com/lucascontreras/IN5530/blob/master/Screenshot_1.png)
