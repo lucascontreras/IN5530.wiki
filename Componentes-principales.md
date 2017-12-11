@@ -39,7 +39,7 @@ D3 puede leer diferentes archivos, dentro de ellos está:
 * JSON `d2.json(archivo.json, function)`
 
 ## SVG: Scalable Vector Graphics
-Lienzo en el cual se dibuja.El cero se encuentra en la esquina superior izquierda.Representación de imágenes escalables,sujetas a interacción y animación.Se puede utilizar CSS,para editar las propiedades de un SVG.
+Lienzo en el cual se dibuja. El cero se encuentra en la esquina superior izquierda.Representación de imágenes escalables,sujetas a interacción y animación. Se puede utilizar CSS, para editar las propiedades de un SVG.
 
 Para definirlo, se debe agregar una línea al código HTML dentro de `<body>`. Se puede trabajar con más de un SVG para mostrar diferentes cosas en la misma página y el 'width' y 'height' son editables y estipulan el tamaño del svg. 
 ```js
@@ -48,7 +48,7 @@ Para definirlo, se debe agregar una línea al código HTML dentro de `<body>`. S
 	</div>
 ```
 ## <g>
-Agrupación de elementos svg,que no tiene representación gráfica.Se utiliza para crear objetos gráficos que incluyan múltiples formas y textos.Por ejemplo:
+Agrupación de elementos svg, que no tiene representación gráfica. Se utiliza para crear objetos gráficos que incluyan múltiples formas y textos. Por ejemplo:
 
 ```js
 <g>
