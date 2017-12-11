@@ -1,15 +1,15 @@
 > El código explicado en esta sección se encuentra en ...
 # Creación de una nube de palabras con d3
 
-Para crear una nube en d3,se necesita usar un layout, disponible en ...
+Para crear una nube en d3, se necesita usar un layout, disponible en ...
 
-Se asigna una escala para el tamaño de las letras,en vez de utilizar números de forma aislada. En este caso se utiliza una escala linear.
+Se asigna una escala para el tamaño de las letras, en vez de utilizar números de forma aislada. En este caso se utiliza una escala linear.
 
 ```js 
 wordScale=d3.scaleLinear().domain([0,100]).range([0,100]);
 ```
 
-Primero se define el elemento d3.layout.cloud(),asignándole dimensiones ([600, 600])
+Primero se define el elemento d3.layout.cloud(), asignándole dimensiones ([600, 600])
 ```js
 d3.layout.cloud().size([600, 600])
 
@@ -27,7 +27,7 @@ Se asigna el tamaño de cada palabra, usando nuestra escala
 ```js
 .fontSize(function(d) { return wordScale(d.frequency); }) 
 ```
-Cuando se termina de inicializar el layout de la nube,se activa "end" asociado a la función draw
+Cuando se termina de inicializar el layout de la nube, se activa "end" asociado a la función draw
 ```js
 .on("end", draw)
 ```
@@ -40,7 +40,7 @@ d3.layout.cloud().size([600, 600])
 	.on("end", draw)
 	.start();
 ```
-Con esto, se asigna draw() to "end", con lo cual el conjunto de datos ya procesados,se convierte en la variable de la función draw, definida a continuación.
+Con esto, se asigna draw() to "end", con lo cual el conjunto de datos ya procesados, se convierte en la variable de la función draw, definida a continuación.
 
 ````js
 function draw(words) {
@@ -74,7 +74,7 @@ wordG.selectAll("text")
 			})
 	.text(function(d) { return d.text; });
 ```
-Las funciones rotate y translate, vienen especificadas dentro del código de la nube.Todo el código hasta ahora, crea un elemento SVG, rotado y posicionado de acuerdo al código, generando la siguiente visualización:
+Las funciones rotate y translate, vienen especificadas dentro del código de la nube. Todo el código hasta ahora, crea un elemento SVG, rotado y posicionado de acuerdo al código, generando la siguiente visualización:
 
 ![Visuaiazión de la nube de palabras sin highlight](https://github.com/lucascontreras/IN5530/blob/master/wordcloud%20sin%20highlight.jpg)
 
