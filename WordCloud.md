@@ -1,7 +1,8 @@
-> El código explicado en esta sección se encuentra en ...
+> El código explicado en esta sección se encuentra en [Wordcloud sin highlight](https://github.com/lucascontreras/IN5530/blob/master/wordcloud%20sin%20highlight.html), [Wordcloud con highlight](https://github.com/lucascontreras/IN5530/blob/master/wordcloud%20con%20highlight.html)
+
 # Creación de una nube de palabras con d3
 
-Para crear una nube en d3, se necesita usar un layout, disponible en ...
+Para crear una nube en d3, se necesita usar un layout, [Wordcloud sin highlight](https://github.com/lucascontreras/IN5530/blob/master/wordcloud%20sin%20highlight.html)
 
 Se asigna una escala para el tamaño de las letras, en vez de utilizar números de forma aislada. En este caso se utiliza una escala linear.
 
@@ -80,6 +81,7 @@ Las funciones rotate y translate, vienen especificadas dentro del código de la 
 
 
 ## Word cloud layout with key word highlighting
+Código disponible en [Wordcloud con highlight](https://github.com/lucascontreras/IN5530/blob/master/wordcloud%20con%20highlight.html)
 
 Primero,se define el conjunto de palabras relevantes que se quieren resaltar.
 ````js
@@ -89,7 +91,9 @@ Para visualizar dos colores de palabras, se anexa el bloque de código escrito a
 ````js
 .style("fill", function(d) {
       console.log(keywords.indexOf(d.text));
-      return (keywords.indexOf(d.text) > -1 ? "red" : "black"); //si la palabra aparece en la lista de palabras,será roja,sino,será negra
+      return (keywords.indexOf(d.text) > -1 ? "red" : "black"); 
 	})   
 ````
+Si la palabra aparece en la lista de palabras,será roja, sino, será negra.
+
 ![Nube de palabras con highlight](https://github.com/lucascontreras/IN5530/blob/master/wordcloud%20con%20highlight.jpg)
